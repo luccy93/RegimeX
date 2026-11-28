@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/luccy93/RegimeX/actions/workflows/ci.yml/badge.svg)](https://github.com/luccy93/RegimeX/actions/workflows/ci.yml)
 
-### Open-Source Market Intelligence Platform
+### Open-Source Market Intelligence the Platform
 
 RegimeX is an open-source platform that gives quantitative researchers, market analysts, and developers the infrastructure to understand market regimes — what they are, how they evolve, what risks they carry, and how strategies behave across them.
 
