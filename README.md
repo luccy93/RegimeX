@@ -148,7 +148,7 @@ For the full engineering guide, see [`docs/V04/README.md`](docs/V04/README.md).
 
 RegimeX is designed as a **Modular Monolith with Asynchronous Workers** — a decision formalized in V03 ([ADR-0001](V03/decisions/ADR-0001-architecture-style.md)).
 
-Key architectural principles:
+Key architectural principles: principal of 
 - **Provider abstraction** — market data providers are swappable without changing business logic
 - **Model abstraction** — regime detection algorithms conform to a standard interface
 - **No look-ahead bias** — quantitative computation is strictly point-in-time
